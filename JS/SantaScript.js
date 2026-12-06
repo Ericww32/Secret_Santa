@@ -46,7 +46,7 @@ let over_the_hill_JSON = {
             "assigned": "Sam",
             "ignore": ["Henry", "Robert", "Melody", "Jeff", "Eric", "Aria"],
             "history": "Cindy",
-            "link": "https://www.amazon.com/registries/gl/guest-view/2EQLX3BJERLIR?ref_=cm_sw_r_apin_ggr-subnav-share_YC4J75WQE3TZRYP1HA70_1&language=en-US"
+            "link": "https://www.amazon.com/registries/gl/guest-view/2EQLX3BJERLIR?ref_=cm_sw_r_cp_ud_ggr-subnav-share_2BDRKQ1EX5HNAMNVHREE"
         },
         {
             "name": "Robert",
@@ -60,7 +60,7 @@ let over_the_hill_JSON = {
             "assigned": "Annette",
             "ignore": ["Cindy", "Mikayla"],
             "history": "Lilly",
-            "link": ""
+            "link": "https://www.amazon.com/hz/wishlist/ls/98ZEB8VPNK6D?ref_=wl_share"
         },
         {
             "name": "Cindy",

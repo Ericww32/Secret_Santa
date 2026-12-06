@@ -6,16 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
     <meta name="description" content="Automatically generate a list of names for the secret santa to keep it honest." />
     <meta name="author" content="Eric Willoughby" />
-    <meta property="og:image" content="./Assets/img/link_photo.jpg">
+    <meta property="og:image" content="./assets/img/link_photo.jpg">
     <meta property="og:image:type" content="image/jpg">
     <meta property="og:image:width" content="512">
     <meta property="og:image:height" content="512">
 
     <title>Secret Santa</title>
 
-    <link href="./Assets/img/favicon.ico" rel="icon" type="image/x-icon" />
-    <link rel="stylesheet" href="./CSS/styles.css" />
-    <link rel="stylesheet" href="./CSS/SantaStyle.css" />
+    <link href="./assets/img/favicon.ico" rel="icon" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/SantaStyle.css" />
+
+    <!-- Saved snow and light / dark choices, then light / dark mode (loads early so the page never flashes the wrong colors) -->
+    <script src="./js/settings.js"></script>
+    <script src="./js/theme.js"></script>
 
     <!-- Font Awesome icons (free version)-->
     <script src="https://use.fontawesome.com/releases/v5.13.0/js/all.js" crossorigin="anonymous"></script>
@@ -71,7 +75,7 @@
             <!-- About Section Content -->
             <div class="row wordy">
                 <div class="text-center m-auto">
-                    <p style="color: white; font: Arial;">Something to note... If you see a persons name in <b
+                    <p style="color: white; font-family: Arial, sans-serif;">Something to note... If you see a persons name in <b
                             style="color: lightgray;">gray</b>,
                         that just means the person doesn't have an Amazon (or any other site)
                         wishlist link. You should totally bother them about sharing their
@@ -111,10 +115,8 @@
     <!-- Add this to new section on how to make new christmas gift registry -->
     <!-- https://www.youtube.com/watch?v=POSBJEa0JeQ -->
 
-    <!-- Copyright Section -->
-    <div class="copyright py-4 text-center text-copyright">
-        <div id="currYear" class="container"></div>
-    </div>
+    <!-- Snow pile stuck to the bottom of the screen (hidden when the snow is turned off) -->
+    <div class="snow-pile" aria-hidden="true"></div>
 
     <!-- Scroll to Top Button (Only visible on small and extra-small screen sizes) -->
     <div class="scroll-to-top d-lg-none position-fixed">
@@ -123,12 +125,11 @@
     </div>
 
     <!-- Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
-    <script src="JS/header.js"></script>
-    <script src="JS/info.js"></script>
-    <script type="text/javascript" src="JS/Snowstorm.js"></script>
+    <script src="./js/jquery.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="js/header.js"></script>
+    <script src="js/info.js"></script>
+    <script src="./js/snow.js"></script>
 </body>
 
 </html>

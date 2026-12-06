@@ -1,0 +1,138 @@
+/*
+Gallery collage
+Photos flow into columns like a collage: 2 on phones, 3 on tablets, 4 on desktop.
+*/
+.collage {
+    column-count: 2;
+    column-gap: 10px;
+}
+
+@media (min-width: 768px) {
+    .collage {
+        column-count: 3;
+        column-gap: 14px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .collage {
+        column-count: 4;
+    }
+}
+
+.collage-item {
+    position: relative;
+    display: block;
+    margin-bottom: 10px;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    break-inside: avoid;
+    cursor: zoom-in;
+}
+
+@media (min-width: 768px) {
+    .collage-item {
+        margin-bottom: 14px;
+    }
+}
+
+.collage-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+/* Until a photo loads, hold its spot with a soft box so the page doesn't jump around
+   (and so photos further down still wait their turn to load) */
+.collage-item:not(.is-loaded) {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.collage-item:not(.is-loaded) img {
+    aspect-ratio: 4 / 3;
+}
+
+.gallery-status {
+    margin: 0 0 1.5rem;
+    text-align: center;
+    font-size: 1.25rem;
+}
+
+.collage-item:hover img,
+.collage-item:focus img {
+    transform: scale(1.04);
+}
+
+/*
+Photo viewer
+*/
+.modal-backdrop.show {
+    opacity: 0.9;
+}
+
+/* Hide the scroll-to-top arrow while a photo is open */
+body.modal-open .scroll-to-top {
+    display: none !important;
+}
+
+.photo-modal .modal-dialog {
+    max-width: 95vw;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.photo-modal .modal-content {
+    align-items: center;
+    background: transparent;
+    border: 0;
+}
+
+.photo-modal img {
+    display: block;
+    max-width: 100%;
+    max-height: 80vh;
+    width: auto;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+/* Close and arrow buttons stay put at the screen edges */
+.photo-button {
+    position: fixed;
+    z-index: 1060;
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.45);
+    color: #fff;
+    font-size: 2.25rem;
+    line-height: 1;
+}
+
+.photo-button:hover,
+.photo-button:focus {
+    background: red;
+    outline: none;
+}
+
+.photo-close {
+    top: 1rem;
+    right: 1rem;
+}
+
+.photo-nav {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.photo-prev {
+    left: 0.5rem;
+}
+
+.photo-next {
+    right: 0.5rem;
+}

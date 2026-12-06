@@ -1,0 +1,215 @@
+/*
+Family tree
+
+Phones and tablets: an indented list. Each generation steps in under its
+parents, with a line down the left side and across to each person.
+
+Desktop (992px and up): a top-down chart. Lines run down from each parent,
+across the top of their kids, and down into each kid. Kids in a
+<ul class="stack"> are listed top to bottom under their parents instead,
+which keeps the chart narrow enough to fit.
+*/
+:root {
+    --tree-line: #2c3e50;
+    --tree-indent: 24px;
+    --tree-gap: 10px;
+}
+
+.tree-container {
+    max-width: 1400px;
+}
+
+.tree,
+.tree ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tree ul {
+    padding-left: var(--tree-indent);
+}
+
+.tree li {
+    position: relative;
+}
+
+.tree ul > li {
+    padding-top: var(--tree-gap);
+}
+
+/*
+People
+*/
+.tree .node {
+    position: relative;
+    display: block;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    font-family: ChristmasMountainFont;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.tree .gen-1 {
+    background-color: red;
+    color: #fff;
+    font-size: 2rem;
+}
+
+.tree .gen-2 {
+    background-color: green;
+    color: #fff;
+}
+
+.tree .gen-3 {
+    background-color: gold;
+    color: black;
+}
+
+.tree .gen-4 {
+    background-color: #fff;
+    color: #b30000;
+    /* an inset shadow instead of a border, so the lines still meet the box edge */
+    box-shadow: inset 0 0 0 2px red, 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/*
+Lines for the indented list
+*/
+/* An L from the parent above, across to this person */
+.tree ul > li > .node::before {
+    content: "";
+    position: absolute;
+    left: calc(var(--tree-indent) * -1 + 10px);
+    top: calc(var(--tree-gap) * -1);
+    width: calc(var(--tree-indent) - 10px);
+    height: calc(50% + var(--tree-gap));
+    border-left: 2px solid var(--tree-line);
+    border-bottom: 2px solid var(--tree-line);
+}
+
+/* The line carrying on down past this person to their younger siblings */
+.tree ul > li:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: calc(var(--tree-indent) * -1 + 10px);
+    top: 0;
+    bottom: 0;
+    border-left: 2px solid var(--tree-line);
+}
+
+/*
+Desktop chart
+*/
+@media (min-width: 992px) {
+    .tree .node {
+        text-align: center;
+    }
+
+    .tree > li > .node {
+        max-width: 22rem;
+        margin: 0 auto;
+    }
+
+    .tree ul:not(.stack) {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        padding: 20px 0 0;
+    }
+
+    .tree ul:not(.stack) > li {
+        flex: var(--span, 1) 1 0;
+        min-width: 0;
+        padding: 20px 6px 0;
+    }
+
+    /* No indented-list lines in the chart part */
+    .tree ul:not(.stack) > li > .node::before {
+        display: none;
+    }
+
+    /* Down from the parent */
+    .tree ul:not(.stack)::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 50%;
+        height: 20px;
+        border-left: 2px solid var(--tree-line);
+    }
+
+    /* Across the top of the kids (each kid draws half on each side)... */
+    .tree ul:not(.stack) > li::before,
+    .tree ul:not(.stack) > li::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: auto;
+        width: 50%;
+        height: 20px;
+        border: 0;
+        border-top: 2px solid var(--tree-line);
+    }
+
+    .tree ul:not(.stack) > li::before {
+        left: auto;
+        right: 50%;
+    }
+
+    /* ...and down into each kid */
+    .tree ul:not(.stack) > li::after {
+        left: 50%;
+        border-left: 2px solid var(--tree-line);
+    }
+
+    /* The ends of the line stop at the first and last kid */
+    .tree ul:not(.stack) > li:first-child::before,
+    .tree ul:not(.stack) > li:last-child::after {
+        border: 0;
+    }
+
+    .tree ul:not(.stack) > li:last-child::before {
+        border-right: 2px solid var(--tree-line);
+        border-top-right-radius: 6px;
+    }
+
+    .tree ul:not(.stack) > li:first-child::after {
+        border-top-left-radius: 6px;
+    }
+
+    /* An only child just hangs straight down from the parent */
+    .tree ul:not(.stack) > li:only-child::before,
+    .tree ul:not(.stack) > li:only-child::after {
+        display: none;
+    }
+
+    .tree ul:not(.stack) > li:only-child {
+        padding-top: 0;
+    }
+
+    .tree .stack .node {
+        font-size: 1.2rem;
+    }
+}
+
+/*
+Dark mode (see js/theme.js)
+*/
+html.theme-dark {
+    --tree-line: #8fa3b8;
+}
+
+.theme-dark .tree .gen-2 {
+    background-color: #146c2e;
+}
+
+.theme-dark .tree .gen-4 {
+    background-color: #1c2b3a;
+    color: #ff6b6b;
+    box-shadow: inset 0 0 0 2px #ff4d4d, 0 4px 10px rgba(0, 0, 0, 0.4);
+}

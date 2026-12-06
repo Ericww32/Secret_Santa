@@ -1,0 +1,53 @@
+{
+    "person": [
+        {
+            "name": "Aidan",
+            "assigned": "Henry",
+            "ignore": ["Imran", "Erin", "Jackie", "Sam", "Ayla", "Aslan"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Ayla",
+            "assigned": "Mikey",
+            "ignore": ["Aidan", "Imran", "Erin", "Jackie", "Sam", "Aslan"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Aslan",
+            "assigned": "Izzy",
+            "ignore": ["Aidan", "Imran", "Erin", "Jackie", "Sam", "Ayla"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Henry",
+            "assigned": "Lilly",
+            "ignore": ["Annette", "Melody", "Jeff", "Eric"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Izzy",
+            "assigned": "Aslan",
+            "ignore": ["David", "Morgan", "Lilly", "Brenda", "Mikey"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Lilly",
+            "assigned": "Aidan",
+            "ignore": ["David", "Morgan", "Brenda", "Izzy", "Mikey"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Mikey",
+            "assigned": "Ayla",
+            "ignore": ["David", "Morgan", "Lilly", "Izzy", "Brenda"],
+            "history": "",
+            "link": ""
+        }
+    ]
+}

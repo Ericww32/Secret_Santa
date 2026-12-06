@@ -1,0 +1,102 @@
+{
+    "person": [
+        {
+            "name": "Brenda",
+            "assigned": "Jackie",
+            "ignore": ["David", "Morgan", "Lilly", "Izzy", "Mikey"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "David",
+            "assigned": "Joe",
+            "ignore": ["Brenda", "Morgan", "Lilly", "Izzy", "Mikey"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Jackie",
+            "assigned": "Cindy",
+            "ignore": ["Sam", "Erin", "Imran", "Aidan", "Ayla", "Aslan"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Sam",
+            "assigned": "Joe",
+            "ignore": ["Jackie", "Erin", "Imran", "Aidan", "Ayla", "Aslan"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Annette",
+            "assigned": "Sam",
+            "ignore": ["Henry", "Melody", "Jeff", "Eric"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Joe",
+            "assigned": "Brenda",
+            "ignore": ["Cindy", "Mikayla"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Cindy",
+            "assigned": "Annette",
+            "ignore": ["Joe", "Mikayla"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Eric",
+            "assigned": "Mikayla",
+            "ignore": ["Henry", "Annette", "Melody", "Jeff"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Erin",
+            "assigned": "Eric",
+            "ignore": ["Imran", "Jackie", "Sam", "Aidan", "Ayla", "Aslan"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Imran",
+            "assigned": "Morgan",
+            "ignore": ["Erin", "Jackie", "Sam", "Aidan", "Ayla", "Aslan"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Jeff",
+            "assigned": "Imran",
+            "ignore": ["Henry", "Annette", "Melody", "Eric"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Melody",
+            "assigned": "Erin",
+            "ignore": ["Henry", "Annette", "Jeff", "Eric"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Mikayla",
+            "assigned": "Jeff",
+            "ignore": ["Cindy", "Joe"],
+            "history": "",
+            "link": ""
+        },
+        {
+            "name": "Morgan",
+            "assigned": "Melody",
+            "ignore": ["David", "Brenda", "Lilly", "Izzy", "Mikey"],
+            "history": "",
+            "link": ""
+        }
+    ]
+}

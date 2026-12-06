@@ -1,0 +1,53 @@
+{
+    "person": [
+        {
+            "name": "Aidan",
+            "assigned": "Mikey",
+            "ignore": ["Imran", "Erin", "Jackie", "Sam", "Ayla", "Aslan"],
+            "history": "Lilly",
+            "link": ""
+        },
+        {
+            "name": "Ayla",
+            "assigned": "Izzy",
+            "ignore": ["Aidan", "Imran", "Erin", "Jackie", "Sam", "Aslan"],
+            "history": "Henry",
+            "link": ""
+        },
+        {
+            "name": "Aslan",
+            "assigned": "Lilly",
+            "ignore": ["Aidan", "Imran", "Erin", "Jackie", "Sam", "Ayla"],
+            "history": "Izzy",
+            "link": ""
+        },
+        {
+            "name": "Henry",
+            "assigned": "Aidan",
+            "ignore": ["Annette", "Melody", "Jeff", "Eric"],
+            "history": "Mikey",
+            "link": "https://www.amazon.com/hz/wishlist/ls/EYCB04U0H7MY/ref=nav_wishlist_lists_3?_encoding=UTF8&type=wishlist"
+        },
+        {
+            "name": "Izzy",
+            "assigned": "Ayla",
+            "ignore": ["David", "Morgan", "Lilly", "Brenda", "Mikey"],
+            "history": "Aslan",
+            "link": ""
+        },
+        {
+            "name": "Lilly",
+            "assigned": "Henry",
+            "ignore": ["David", "Morgan", "Brenda", "Izzy", "Mikey"],
+            "history": "Ayla",
+            "link": "https://www.amazon.com/registries/holiday/2HC3EM405FBX6/guest-view"
+        },
+        {
+            "name": "Mikey",
+            "assigned": "Aslan",
+            "ignore": ["David", "Morgan", "Lilly", "Izzy", "Brenda"],
+            "history": "Aidan",
+            "link": ""
+        }
+    ]
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Automatically generate a list of names for the secret santa to keep it honest." />
+    <meta name="author" content="Eric Willoughby" />
+    <meta property="og:image" content="./assets/img/link_photo.jpg">
+    <meta property="og:image:type" content="image/jpg">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+
+    <title>Secret Santa</title>
+
+    <link href="./assets/img/favicon.ico" rel="icon" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/SantaStyle.css" />
+    <link rel="stylesheet" href="./css/gallery.css" />
+
+    <!-- Saved snow and light / dark choices, then light / dark mode (loads early so the page never flashes the wrong colors) -->
+    <script src="./js/settings.js"></script>
+    <script src="./js/theme.js"></script>
+
+    <!-- Font Awesome icons (free version)-->
+    <script src="https://use.fontawesome.com/releases/v5.13.0/js/all.js" crossorigin="anonymous"></script>
+</head>
+
+<body id="page-top">
+    <!-- Navigation -->
+    <div id="header-container"></div>
+
+    <!-- Gallery Section -->
+    <section class="page-section jolly text-white mb-0" id="gallery">
+        <div class="container">
+            <br><br>
+            <!-- Gallery Section Heading -->
+            <h2 class="page-section-heading text-center text-uppercase text-jolly">Gallery</h2>
+            <!-- Icon Divider -->
+            <div class="divider-custom divider-light">
+                <div class="divider-custom-line"></div>
+                <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+                <div class="divider-custom-line"></div>
+            </div>
+
+            <!--
+                The photos fill in on their own (js/gallery.js): to add one, drop it in
+                assets/img/fam_pics/ and push. No changes needed here.
+            -->
+            <p class="gallery-status" role="status">Loading photos&hellip;</p>
+            <div class="collage"></div>
+        </div>
+    </section>
+
+    <!-- Photo viewer (opens when a photo is tapped) -->
+    <div class="modal fade photo-modal" id="photoModal" tabindex="-1" role="dialog" aria-label="Photo viewer" aria-hidden="true">
+        <button type="button" class="photo-button photo-close" data-dismiss="modal" aria-label="Close">&times;</button>
+        <button type="button" class="photo-button photo-nav photo-prev" aria-label="Previous photo">&lsaquo;</button>
+        <button type="button" class="photo-button photo-nav photo-next" aria-label="Next photo">&rsaquo;</button>
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <img id="photoModalImg" src="" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- Snow pile stuck to the bottom of the screen (hidden when the snow is turned off) -->
+    <div class="snow-pile" aria-hidden="true"></div>
+
+    <!-- Scroll to Top Button (Only visible on small and extra-small screen sizes) -->
+    <div class="scroll-to-top d-lg-none position-fixed">
+        <a class="js-scroll-trigger d-block text-center text-white rounded" href="#page-top"><i
+                class="fa fa-chevron-up"></i></a>
+    </div>
+
+    <!-- Add this to new section on how to make new christmas gift registry -->
+    <!-- https://www.youtube.com/watch?v=POSBJEa0JeQ -->
+
+    <!-- Scripts -->
+    <script src="./js/jquery.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/header.js"></script>
+    <script src="./js/gallery.js"></script>
+    <script src="./js/snow.js"></script>
+</body>
+
+</html>

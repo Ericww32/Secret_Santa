@@ -117,7 +117,7 @@ let over_the_hill_JSON = {
             "assigned": "Cindy",
             "ignore": ["David", "Morgan", "Brenda", "Izzy", "Trystan", "Mikey"],
             "history": "Annette",
-            "link": "https://www.amazon.com/registries/gl/guest-view/PK2YSMZEA27R"
+            "link": "https://www.amazon.com/registries/gl/guest-view/23Y4OEFRPLK6Z?ref_=cm_sw_r_apin_ggr-subnav-share_KEYDQ6HQFRGZ9WQTX9SP&language=en-US"
         },
         {
             "name": "Trystan",
